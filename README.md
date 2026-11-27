@@ -72,6 +72,17 @@ The dashboard includes:
 Online Retail II historical transaction dataset.
 
 Source: https://archive.ics.uci.edu/dataset/502/online+retail+ii
+### Dataset Setup
+
+1. Download the Online Retail II dataset from the source above.
+2. Save it as `online_retail_II.xlsx` inside the `data/` folder.
+3. Install the required Python libraries:
+
+   pip install -r requirements.txt
+
+4. Run the data cleaning script:
+
+   python scripts/data_cleaning.py
 
 ## Business Recommendations
 
